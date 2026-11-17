@@ -23,6 +23,7 @@ is figures and summary statistics, not narrative prose.
 - `analysis5.py` — Task 4: treats birthweight as a 5th measurement occasion
   (j=5, t=birthday). Imports from `analysis.py` via a normal relative import
   (`from analysis import lowess, trim_tails, FRAC, TRIM`) — no sys.path hacks.
+- `bayes_fit.py` — fits Dr. Sinha's Nov 6 5-occasion longitudinal model in PyMC (nutpie NUTS) to check convergence; writes `bayes_summary.csv` and `bayes_contrasts.csv` to `figures/`.
 
 Keep scripts flat in the repo root; do not reorganize into `src/`.
 Figures and summary CSVs go to `./figures/` (created via `os.makedirs`).
